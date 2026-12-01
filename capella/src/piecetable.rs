@@ -1,0 +1,50 @@
+use std::collections::BTreeMap;
+use crate::direction::DIREC_DIAG1_U2D;
+use crate::direction::DIREC_DIAG1_D2U;
+use crate::direction::DIREC_DIAG2_U2D;
+use crate::direction::DIREC_DIAG2_D2U;
+use crate::direction::DIREC_FILE_U2D;
+use crate::direction::DIREC_FILE_D2U;
+use crate::direction::DIREC_RANK_L2R;
+use crate::direction::DIREC_RANK_R2L;
+use crate::direction::DIREC_KNIGHT_L_U2D;
+use crate::direction::DIREC_KNIGHT_R_U2D;
+use crate::direction::DIREC_KNIGHT_L_D2U;
+use crate::direction::DIREC_KNIGHT_R_D2U;
+use crate::piece::PAWN;
+use crate::piece::LANCE;
+use crate::piece::KNIGHT;
+use crate::piece::SILVER;
+use crate::piece::GOLD;
+use crate::piece::BISHOP;
+use crate::piece::ROOK;
+use crate::piece::KING;
+use crate::piece::PRO_PAWN;
+use crate::piece::PRO_LANCE;
+use crate::piece::PRO_KNIGHT;
+use crate::piece::PRO_SILVER;
+use crate::piece::HORSE;
+use crate::piece::DRAGON;
+
+pub fn pt_init()->[BTreeMap<i8, Vec<i8>>; 2]
+{
+    let mut map: BTreeMap<i8, Vec<i8>> = BTreeMap::new();
+    map.insert(DIREC_DIAG2_U2D, vec!(SILVER,GOLD,BISHOP,PRO_PAWN,PRO_LANCE,PRO_KNIGHT, PRO_SILVER, HORSE, DRAGON));
+    map.insert(DIREC_FILE_U2D, vec!(PAWN,LANCE,SILVER,GOLD,ROOK,PRO_PAWN,PRO_LANCE,PRO_KNIGHT, PRO_SILVER, HORSE, DRAGON));
+    map.insert(DIREC_DIAG1_U2D, vec!(SILVER,GOLD,BISHOP,PRO_PAWN,PRO_LANCE,PRO_KNIGHT,PRO_SILVER,HORSE,DRAGON));
+    map.insert(DIREC_RANK_L2R, vec!(GOLD,ROOK,PRO_PAWN,PRO_LANCE,PRO_KNIGHT,PRO_SILVER,HORSE,DRAGON));
+    map.insert(DIREC_RANK_R2L, vec!(GOLD,ROOK,PRO_PAWN,PRO_LANCE,PRO_KNIGHT,PRO_SILVER,HORSE,DRAGON));
+    map.insert(DIREC_DIAG2_D2U, vec!(SILVER,BISHOP,HORSE,DRAGON));
+    map.insert(DIREC_FILE_D2U, vec!(GOLD,ROOK,PRO_PAWN,PRO_LANCE,PRO_KNIGHT,PRO_SILVER,HORSE,DRAGON));
+    map.insert(DIREC_DIAG1_D2U, vec!(SILVER,BISHOP,HORSE,DRAGON));
+    let mut map2: BTreeMap<i8, Vec<i8>> = BTreeMap::new();
+    map2.insert(DIREC_DIAG2_D2U, vec!(SILVER,GOLD,BISHOP,PRO_PAWN,PRO_LANCE,PRO_KNIGHT, PRO_SILVER, HORSE, DRAGON));
+    map2.insert(DIREC_FILE_D2U, vec!(PAWN,LANCE,SILVER,GOLD,ROOK,PRO_PAWN,PRO_LANCE,PRO_KNIGHT, PRO_SILVER, HORSE, DRAGON));
+    map2.insert(DIREC_DIAG1_D2U, vec!(SILVER,GOLD,BISHOP,PRO_PAWN,PRO_LANCE,PRO_KNIGHT,PRO_SILVER,HORSE,DRAGON));
+    map2.insert(DIREC_RANK_L2R, vec!(GOLD,ROOK,PRO_PAWN,PRO_LANCE,PRO_KNIGHT,PRO_SILVER,HORSE,DRAGON));
+    map2.insert(DIREC_RANK_R2L, vec!(GOLD,ROOK,PRO_PAWN,PRO_LANCE,PRO_KNIGHT,PRO_SILVER,HORSE,DRAGON));
+    map2.insert(DIREC_DIAG2_U2D, vec!(SILVER,BISHOP,HORSE,DRAGON));
+    map2.insert(DIREC_FILE_U2D, vec!(GOLD,ROOK,PRO_PAWN,PRO_LANCE,PRO_KNIGHT,PRO_SILVER,HORSE,DRAGON));
+    map2.insert(DIREC_DIAG1_U2D, vec!(SILVER,BISHOP,HORSE,DRAGON));
+    return [map, map2];
+}
