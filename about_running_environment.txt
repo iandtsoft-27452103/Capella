@@ -1,0 +1,78 @@
+2026/12/08
+
+This software's running environment is a bit complicated, so the directory structure is described here.
+
+[capella] -------- [files]
+                   [model]
+                   [result_files]
+                   [src]
+
+【files in [capella\]】
+.gitignore
+Cargo.lock
+Cargo.toml
+(3 files)
+
+【files in [capella\files\]】
+abb_chk_table.txt
+abb_cross_attacks.txt
+abb_cross_mask_ex.txt
+abb_diag1_attacks.txt
+abb_diag1_mask_ex.txt
+abb_diag2_attacks.txt
+abb_diag2_mask_ex.txt
+abb_diagonal_attacks.txt
+abb_diagonal_mask_ex.txt
+abb_file_attacks.txt
+abb_file_mask_ex.txt
+abb_lance_attacks.txt
+abb_lance_mask_ex.txt
+abb_obstacles.txt
+abb_rank_attacks.txt
+abb_rank_mask_ex.txt
+(16 files)
+
+【files in [capella\model\]】
+model.onnx
+model_value.onnx
+(2 files)
+
+【files in [capella\result_files\]】
+* There is no file. Analyzing result file will be created here.
+
+【files in [capella\src\]】
+analyze.rs
+atkop.rs
+attacks.rs
+bitboard.rs
+board.rs
+class.rs
+color.rs
+common.rs
+csa.rs
+data.rs
+directions.rs
+env.rs
+feature.rs
+genmoves.rs
+hash.rs
+inout.rs
+marin.rs
+map.rs
+mate.rs
+mate1ply.rs
+mcts.rs
+model.rs
+move.rs
+node.rs
+piece.rs
+piecetable.rs
+record.rs
+sfen.rs
+sort.rs
+test_wrapper.rs
+test0.rs
+test1.rs
+test2.rs
+train_policy.rs
+tt.rs
