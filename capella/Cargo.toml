@@ -1,0 +1,19 @@
+[package]
+name = "capella"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+burn = { version = "0.21.0", features = ["autodiff", "train", "cuda", "tch"] }
+burn-autodiff = "0.21.0"
+burn-backend = "0.21.0"
+burn-core = "0.21.0"
+burn-cuda = "0.21.0"
+burn-optim = "0.21.0"
+burn-store = "0.21.0"
+burn-tch = "0.21.0"
+ndarray = "0.17.2"
+ort = { version = "2.0.0-rc.14", features = ["cuda"] }
+rand = "0.10.3"
